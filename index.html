@@ -1,1 +1,55 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meu Portfólio</title>
+  <style>
+    :root { --bg:#0f1220; --card:#161a2b; --text:#e6eaf2; --muted:#9aa3b2; }
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,Segoe UI,Roboto}
+    .wrap{max-width:1100px;margin:0 auto;padding:28px}
+    header{padding:28px 0;text-align:center}
+    h1{margin:0 0 6px;font-size:32px}
+    p.lead{margin:0;color:var(--muted)}
+    .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:28px}
+    .card{background:var(--card);border:1px solid #242a40;border-radius:14px;padding:14px}
+    .thumb{aspect-ratio:16/9;background:#0b0e19;border-radius:10px;margin-bottom:10px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+    .links a{margin-right:12px;color:#7db1ff;text-decoration:none}
+    .hero{margin-top:34px;background:var(--card);border:1px solid #242a40;border-radius:14px;padding:18px}
+    .hero img{width:100%;height:auto;border-radius:10px;display:block}
+    .about{margin-top:24px;background:var(--card);border:1px solid #242a40;border-radius:14px;padding:18px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Seu Nome — Portfólio</h1>
+      <p class="lead">Dashboards e projetos em Power BI</p>
+    </header>
+
+    <!-- Galeria de 6 dashboards -->
+    <section class="grid">
+      <div class="card"><div class="thumb">Prévia 1</div><strong>Dashboard 1</strong><div class="links"><a href="#">Demo</a><a href="#">PBIX</a></div></div>
+      <div class="card"><div class="thumb">Prévia 2</div><strong>Dashboard 2</strong><div class="links"><a href="#">Demo</a><a href="#">PBIX</a></div></div>
+      <div class="card"><div class="thumb">Prévia 3</div><strong>Dashboard 3</strong><div class="links"><a href="#">Demo</a><a href="#">PBIX</a></div></div>
+      <div class="card"><div class="thumb">Prévia 4</div><strong>Dashboard 4</strong><div class="links"><a href="#">Demo</a><a href="#">PBIX</a></div></div>
+      <div class="card"><div class="thumb">Prévia 5</div><strong>Dashboard 5</strong><div class="links"><a href="#">Demo</a><a href="#">PBIX</a></div></div>
+      <div class="card"><div class="thumb">Prévia 6</div><strong>Dashboard 6</strong><div class="links"><a href="#">Demo</a><a href="#">PBIX</a></div></div>
+    </section>
+
+    <!-- Espaço para imagem grande -->
+    <section class="hero">
+      <h2>Imagem destaque</h2>
+      <img src="https://picsum.photos/1200/600" alt="Imagem grande do projeto">
+    </section>
+
+    <!-- Sobre mim -->
+    <section class="about">
+      <h2>Sobre mim</h2>
+      <p>Escreva um parágrafo curto: sua experiência, ferramentas (Power BI, DAX, SQL), e o tipo de problema que você resolve.</p>
+      <p><strong>Contato:</strong> seuemail@exemplo.com · LinkedIn · GitHub</p>
+    </section>
+  </div>
+</body>
+</html>
 
